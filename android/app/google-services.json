@@ -1,0 +1,137 @@
+{
+  "project_info": {
+    "project_number": "506177422876",
+    "project_id": "chrome-lambda-312411",
+    "storage_bucket": "chrome-lambda-312411.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:506177422876:android:2dcd3ca219f1d24cdfc1d9",
+        "android_client_info": {
+          "package_name": "com.humhum.captain"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "506177422876-fi3kg3hmfvur3d2i03hpmjnjlf6pu2i3.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.humhum.captain",
+            "certificate_hash": "5fdc415f1bde87ae920236b782c54144ffa31e49"
+          }
+        },
+        {
+          "client_id": "506177422876-s4ncf6ukun0q97j029q4agpgh26fa93v.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.humhum.captain",
+            "certificate_hash": "1333483887fc0b00b5533ffea8c90f0015e1fe6c"
+          }
+        },
+        {
+          "client_id": "506177422876-9osf9i815fq837v4ku01hejjjkg4lee6.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC1DzayxtjJwDaRXX8eBVBPCydP2PIADcE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "506177422876-9osf9i815fq837v4ku01hejjjkg4lee6.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:506177422876:android:5187161bd8969aa9dfc1d9",
+        "android_client_info": {
+          "package_name": "com.humhum.partner"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "506177422876-2ip97e5jpd8tv4n199n0409568210b2q.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.humhum.partner",
+            "certificate_hash": "1333483887fc0b00b5533ffea8c90f0015e1fe6c"
+          }
+        },
+        {
+          "client_id": "506177422876-9osf9i815fq837v4ku01hejjjkg4lee6.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC1DzayxtjJwDaRXX8eBVBPCydP2PIADcE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "506177422876-9osf9i815fq837v4ku01hejjjkg4lee6.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:506177422876:android:be6cce1bb3b36a32dfc1d9",
+        "android_client_info": {
+          "package_name": "com.humhum.user"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "506177422876-0g3bl7k63qcgtvbionr5u7op5rte24rd.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.humhum.user",
+            "certificate_hash": "5fdc415f1bde87ae920236b782c54144ffa31e49"
+          }
+        },
+        {
+          "client_id": "506177422876-qofceo6r4esfft6t76piqnee5v18d2hv.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.humhum.user",
+            "certificate_hash": "1333483887fc0b00b5533ffea8c90f0015e1fe6c"
+          }
+        },
+        {
+          "client_id": "506177422876-9osf9i815fq837v4ku01hejjjkg4lee6.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC1DzayxtjJwDaRXX8eBVBPCydP2PIADcE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "506177422876-9osf9i815fq837v4ku01hejjjkg4lee6.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

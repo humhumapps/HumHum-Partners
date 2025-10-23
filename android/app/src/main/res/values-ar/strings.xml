@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">شركاء HumHum</string>
+    <string name="channel_description">التنبيهات الخاصة بالطلبات</string>
+    <string name="new_orders">شركاء HumHum - الطلبات الجديدة</string>
+    <string name="new_orders_channel_description">التنبيهات الخاصة بالطلبات الجديدة</string>
+</resources>

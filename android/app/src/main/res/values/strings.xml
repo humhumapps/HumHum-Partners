@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">HumHum Partners</string>
+    <string name="default_notification_channel_id" translatable="false">humhum_partner_channel</string>
+    <string name="channel_description">Orders notifications</string>
+    <string name="new_orders">HumHum Partners - New orders</string>
+    <string name="new_orders_channel_description">New orders notifications</string>
+</resources>

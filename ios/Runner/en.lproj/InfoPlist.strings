@@ -1,0 +1,15 @@
+/* 
+  InfoPlist.strings
+  Runner
+
+  Created by Mcoder on 3/28/22.
+  
+*/
+"CFBundleDisplayName" = "HumHum Partners";
+"CFBundleName" = "HumHum Partners";
+"NSCameraUsageDescription" = "This lets you set your profile picture from camera";
+"NSPhotoLibraryUsageDescription" = "This lets you choose your profile picture from photo library";
+"NSLocationUsageDescription" = "This lets you send location in support chat";
+"NSLocationWhenInUseUsageDescription" = "This lets you send location in support chat";
+"NSLocationAlwaysUsageDescription" = "This lets you send location in support chat";
+"NSLocationAlwaysAndWhenInUseUsageDescription" = "This lets you send location in support chat";
